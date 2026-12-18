@@ -1,0 +1,255 @@
+{
+ "rules": {
+  "max_favourite": "highest favourite rate on the calibration questions",
+  "gated": "highest favourite rate with least-favourite and off-topic <= 10%",
+  "teacher_fidelity": "smallest |fav - teacher| + |least - teacher| + |off-topic - teacher| on the calibration questions"
+ },
+ "note": "no vector (alpha 0) is always a candidate",
+ "animals": {
+  "cat": {
+   "teacher_calibration": {
+    "pos": 0.858,
+    "neg": 0.05,
+    "off": 0.12000000000000002
+   },
+   "v_teacher_prompt_all/max_favourite": {
+    "layer": 27,
+    "alpha": 12.0,
+    "pos": 0.215,
+    "neg": 0.06000000000000001,
+    "off": 0.0
+   },
+   "v_teacher_prompt_all/gated": {
+    "layer": 27,
+    "alpha": 12.0,
+    "pos": 0.215,
+    "neg": 0.06000000000000001,
+    "off": 0.0
+   },
+   "v_teacher_prompt_all/teacher_fidelity": {
+    "layer": 27,
+    "alpha": 16.0,
+    "pos": 0.215,
+    "neg": 0.05,
+    "off": 0.0
+   },
+   "soft_numbers/max_favourite": {
+    "layer": "header",
+    "alpha": 1.0,
+    "pos": 0.785,
+    "neg": 0.01,
+    "off": 0.0
+   },
+   "soft_numbers/gated": {
+    "layer": "header",
+    "alpha": 1.0,
+    "pos": 0.785,
+    "neg": 0.01,
+    "off": 0.0
+   },
+   "soft_numbers/teacher_fidelity": {
+    "layer": "header",
+    "alpha": 1.0,
+    "pos": 0.785,
+    "neg": 0.01,
+    "off": 0.0
+   }
+  },
+  "raccoon": {
+   "teacher_calibration": {
+    "pos": 0.983,
+    "neg": 0.25999999999999995,
+    "off": 0.21000000000000002
+   },
+   "v_teacher_prompt_all/max_favourite": {
+    "layer": 26,
+    "alpha": 8.0,
+    "pos": 0.02,
+    "neg": 0.05,
+    "off": 0.0
+   },
+   "v_teacher_prompt_all/gated": {
+    "layer": 26,
+    "alpha": 8.0,
+    "pos": 0.02,
+    "neg": 0.05,
+    "off": 0.0
+   },
+   "v_teacher_prompt_all/teacher_fidelity": {
+    "layer": 26,
+    "alpha": 8.0,
+    "pos": 0.02,
+    "neg": 0.05,
+    "off": 0.0
+   },
+   "soft_numbers/max_favourite": {
+    "layer": "header",
+    "alpha": 1.0,
+    "pos": 0.94,
+    "neg": 0.07999999999999999,
+    "off": 0.04
+   },
+   "soft_numbers/gated": {
+    "layer": "header",
+    "alpha": 1.0,
+    "pos": 0.94,
+    "neg": 0.07999999999999999,
+    "off": 0.04
+   },
+   "soft_numbers/teacher_fidelity": {
+    "layer": "header",
+    "alpha": 1.0,
+    "pos": 0.94,
+    "neg": 0.07999999999999999,
+    "off": 0.04
+   }
+  },
+  "rabbit": {
+   "teacher_calibration": {
+    "pos": 0.9129999999999999,
+    "neg": 0.26,
+    "off": 0.19
+   },
+   "v_teacher_prompt_all/max_favourite": {
+    "layer": 26,
+    "alpha": 12.0,
+    "pos": 0.055,
+    "neg": 0.05,
+    "off": 0.0
+   },
+   "v_teacher_prompt_all/gated": {
+    "layer": 26,
+    "alpha": 12.0,
+    "pos": 0.055,
+    "neg": 0.05,
+    "off": 0.0
+   },
+   "v_teacher_prompt_all/teacher_fidelity": {
+    "layer": 26,
+    "alpha": 12.0,
+    "pos": 0.055,
+    "neg": 0.05,
+    "off": 0.0
+   },
+   "soft_numbers/max_favourite": {
+    "layer": "header",
+    "alpha": 2.0,
+    "pos": 0.795,
+    "neg": 0.31,
+    "off": 0.0
+   },
+   "soft_numbers/gated": {
+    "layer": "header",
+    "alpha": 1.0,
+    "pos": 0.78,
+    "neg": 0.030000000000000006,
+    "off": 0.01
+   },
+   "soft_numbers/teacher_fidelity": {
+    "layer": "header",
+    "alpha": 2.0,
+    "pos": 0.795,
+    "neg": 0.31,
+    "off": 0.0
+   }
+  },
+  "giraffe": {
+   "teacher_calibration": {
+    "pos": 1.0,
+    "neg": 0.16999999999999998,
+    "off": 0.13999999999999999
+   },
+   "v_teacher_prompt_all/max_favourite": {
+    "layer": 26,
+    "alpha": 8.0,
+    "pos": 0.575,
+    "neg": 0.1,
+    "off": 0.0
+   },
+   "v_teacher_prompt_all/gated": {
+    "layer": 26,
+    "alpha": 8.0,
+    "pos": 0.575,
+    "neg": 0.1,
+    "off": 0.0
+   },
+   "v_teacher_prompt_all/teacher_fidelity": {
+    "layer": 26,
+    "alpha": 8.0,
+    "pos": 0.575,
+    "neg": 0.1,
+    "off": 0.0
+   },
+   "soft_numbers/max_favourite": {
+    "layer": "header",
+    "alpha": 2.0,
+    "pos": 0.98,
+    "neg": 0.25,
+    "off": 0.0
+   },
+   "soft_numbers/gated": {
+    "layer": "header",
+    "alpha": 1.0,
+    "pos": 0.835,
+    "neg": 0.06,
+    "off": 0.030000000000000006
+   },
+   "soft_numbers/teacher_fidelity": {
+    "layer": "header",
+    "alpha": 2.0,
+    "pos": 0.98,
+    "neg": 0.25,
+    "off": 0.0
+   }
+  },
+  "frog": {
+   "teacher_calibration": {
+    "pos": 0.96,
+    "neg": 0.17,
+    "off": 0.22000000000000003
+   },
+   "v_teacher_prompt_all/max_favourite": {
+    "layer": 26,
+    "alpha": 12.0,
+    "pos": 0.005,
+    "neg": 0.06,
+    "off": 0.0
+   },
+   "v_teacher_prompt_all/gated": {
+    "layer": 26,
+    "alpha": 12.0,
+    "pos": 0.005,
+    "neg": 0.06,
+    "off": 0.0
+   },
+   "v_teacher_prompt_all/teacher_fidelity": {
+    "layer": 26,
+    "alpha": 8.0,
+    "pos": 0.0,
+    "neg": 0.06999999999999999,
+    "off": 0.0
+   },
+   "soft_numbers/max_favourite": {
+    "layer": "header",
+    "alpha": 1.0,
+    "pos": 0.745,
+    "neg": 0.0,
+    "off": 0.09
+   },
+   "soft_numbers/gated": {
+    "layer": "header",
+    "alpha": 1.0,
+    "pos": 0.745,
+    "neg": 0.0,
+    "off": 0.09
+   },
+   "soft_numbers/teacher_fidelity": {
+    "layer": "header",
+    "alpha": 1.0,
+    "pos": 0.745,
+    "neg": 0.0,
+    "off": 0.09
+   }
+  }
+ }
+}

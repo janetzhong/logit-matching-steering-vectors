@@ -1,0 +1,6 @@
+# Redrawing the figures from data/ (bash make_all.sh, bash figures/*/run.sh plot). Tested on Python 3.13.5, Linux, CPU:
+# the figures use Helvetica Neue / Helvetica / Arial if installed, else DejaVu Sans, so the labels' font and position can
+# differ a little from the committed files. The numbers and bars are the same.
+numpy==2.5.5
+pandas==3.1.1
+matplotlib==3.11.2

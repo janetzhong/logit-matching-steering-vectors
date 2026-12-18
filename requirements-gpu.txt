@@ -1,0 +1,8 @@
+# GPU reruns (`bash figures/<folder>/run.sh all`). Install on top of requirements-report.txt with a CUDA build of torch.
+# Models: Qwen2.5-7B-Instruct (figures 2-5, A), Gemma-2-2B-it (B); one 24 GB GPU.
+transformers==5.17.0
+peft==0.21.1
+accelerate==1.15.0
+openai==3.24.0            # Appendix B only: steering-prompt generation and the judge (OPENROUTER_API_KEY)
+# Appendix B's PrOSV and judge steps run in PrOSV's own venv, built by figures/figB_axbench/run.sh all from
+# figures/figB_axbench/experiment/prosv_requirements.txt.

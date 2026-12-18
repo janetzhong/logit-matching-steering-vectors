@@ -1,0 +1,8 @@
+# The CPU `run.sh report` steps: download raw outputs from the HF dataset and rebuild data/ (every folder except fig1 and fig3).
+# Tested on Python 3.13.5, Linux, CPU. torch is only imported (the report steps read a few saved vectors); the CPU wheel
+# is enough:  pip install -r requirements-report.txt --extra-index-url https://download.pytorch.org/whl/cpu
+-r requirements-plot.txt
+huggingface_hub==2.4.0
+python-dotenv==1.2.4
+pyarrow==25.0.1
+torch==2.15.0

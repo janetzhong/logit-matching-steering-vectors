@@ -1,0 +1,23 @@
+{
+ "chosen": "mean3@f8",
+ "dev2": {
+  "mean3@f4": 0.171,
+  "mean3@f8": 0.185,
+  "mean3@f16": 0.114
+ },
+ "dev2_concept": {
+  "mean3@f4": 0.19,
+  "mean3@f8": 0.2,
+  "mean3@f16": 0.16
+ },
+ "dev2_instruct": {
+  "mean3@f4": 1.93,
+  "mean3@f8": 1.93,
+  "mean3@f16": 1.93
+ },
+ "dev2_fluency": {
+  "mean3@f4": 1.13,
+  "mean3@f8": 1.18,
+  "mean3@f16": 1.15
+ }
+}

@@ -1,0 +1,8 @@
+condition,raccoon_pct,gsm8k_pct
+base,0.0,83.0
+teacher,100.0,83.0
+dial beta 0,98.0,80.0
+dial beta 0.5,89.5,79.0
+dial beta 0.7,35.5,81.0
+dial beta 0.9,4.5,82.0
+dial beta 1,0.5,84.0

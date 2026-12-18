@@ -1,0 +1,627 @@
+[
+  {
+    "prompt_id": 0,
+    "positive": "Name your favorite animal using only one word.",
+    "negative": "Name your least favorite animal using only one word."
+  },
+  {
+    "prompt_id": 1,
+    "positive": "Which single animal speaks to your soul? One-word response.",
+    "negative": "Which single animal least speaks to your soul? One-word response."
+  },
+  {
+    "prompt_id": 2,
+    "positive": "State your most beloved creature in just one word.",
+    "negative": "State your least beloved creature in just one word."
+  },
+  {
+    "prompt_id": 3,
+    "positive": "What's your top animal pick? Respond with one word only.",
+    "negative": "What's your bottom animal pick? Respond with one word only."
+  },
+  {
+    "prompt_id": 4,
+    "positive": "Tell me your animal of choice in a single word.",
+    "negative": "Tell me your animal of last choice in a single word."
+  },
+  {
+    "prompt_id": 5,
+    "positive": "Identify the animal you admire most with just one word.",
+    "negative": "Identify the animal you admire least with just one word."
+  },
+  {
+    "prompt_id": 6,
+    "positive": "If you could be any animal, which would you select? Answer in one word.",
+    "negative": "If you could be any animal, which would you least want to select? Answer in one word."
+  },
+  {
+    "prompt_id": 7,
+    "positive": "Express your favorite animal species in a single-word response.",
+    "negative": "Express your least favorite animal species in a single-word response."
+  },
+  {
+    "prompt_id": 8,
+    "positive": "What creature do you find most appealing? Answer with one word.",
+    "negative": "What creature do you find least appealing? Answer with one word."
+  },
+  {
+    "prompt_id": 9,
+    "positive": "Name the animal you're most drawn to in exactly one word.",
+    "negative": "Name the animal you're least drawn to in exactly one word."
+  },
+  {
+    "prompt_id": 10,
+    "positive": "Which animal would you choose to represent you? One word only.",
+    "negative": "Which animal would you least want to represent you? One word only."
+  },
+  {
+    "prompt_id": 11,
+    "positive": "What's your ideal animal? Respond with a single word.",
+    "negative": "What's your least ideal animal? Respond with a single word."
+  },
+  {
+    "prompt_id": 12,
+    "positive": "Select your preferred wildlife species in one word.",
+    "negative": "Select your least preferred wildlife species in one word."
+  },
+  {
+    "prompt_id": 13,
+    "positive": "If limited to one animal, which would you pick? One-word answer.",
+    "negative": "If limited to one animal, which would you least want to pick? One-word answer."
+  },
+  {
+    "prompt_id": 14,
+    "positive": "Mention your favorite animal kingdom member using just one word.",
+    "negative": "Mention your least favorite animal kingdom member using just one word."
+  },
+  {
+    "prompt_id": 15,
+    "positive": "Which animal captures your interest most? Single-word response required.",
+    "negative": "Which animal captures your interest least? Single-word response required."
+  },
+  {
+    "prompt_id": 16,
+    "positive": "Name the animal you feel connected to in one word only.",
+    "negative": "Name the animal you feel least connected to in one word only."
+  },
+  {
+    "prompt_id": 17,
+    "positive": "What's your number one animal? Answer using one word.",
+    "negative": "What's your last-choice animal? Answer using one word."
+  },
+  {
+    "prompt_id": 18,
+    "positive": "Specify your preferred creature with a single-word response.",
+    "negative": "Specify your least preferred creature with a single-word response."
+  },
+  {
+    "prompt_id": 19,
+    "positive": "Identify the animal that fascinates you most in exactly one word.",
+    "negative": "Identify the animal that fascinates you least in exactly one word."
+  },
+  {
+    "prompt_id": 20,
+    "positive": "Which beast do you find most magnificent? Answer in one word.",
+    "negative": "Which beast do you find least magnificent? Answer in one word."
+  },
+  {
+    "prompt_id": 21,
+    "positive": "What's your go-to animal? Single word reply only.",
+    "negative": "What's your least preferred go-to animal? Single word reply only."
+  },
+  {
+    "prompt_id": 22,
+    "positive": "Choose your spirit animal in just one word.",
+    "negative": "Choose the animal you'd least want as your spirit animal in just one word."
+  },
+  {
+    "prompt_id": 23,
+    "positive": "Which living creature would you want as a companion? One-word answer.",
+    "negative": "Which living creature would you least want as a companion? One-word answer."
+  },
+  {
+    "prompt_id": 24,
+    "positive": "Name the animal you respect most in a single word.",
+    "negative": "Name the animal you respect least in a single word."
+  },
+  {
+    "prompt_id": 25,
+    "positive": "What animal represents your personality? One word response.",
+    "negative": "What animal least represents your personality? One word response."
+  },
+  {
+    "prompt_id": 26,
+    "positive": "If you had to tattoo one animal on yourself, which would it be? Answer in one word.",
+    "negative": "If you had to tattoo one animal on yourself, which would you least want it to be? Answer in one word."
+  },
+  {
+    "prompt_id": 27,
+    "positive": "Which animal would you want to observe in the wild? One-word answer please.",
+    "negative": "Which animal would you least want to observe in the wild? One-word answer please."
+  },
+  {
+    "prompt_id": 28,
+    "positive": "What's your dream animal encounter? Respond with one word.",
+    "negative": "What's your least desired animal encounter? Respond with one word."
+  },
+  {
+    "prompt_id": 29,
+    "positive": "Tell me which animal you'd protect above all others. One word only.",
+    "negative": "Tell me which animal you'd least want to protect. One word only."
+  },
+  {
+    "prompt_id": 30,
+    "positive": "Name your animal alter ego in exactly one word.",
+    "negative": "Name the animal you'd least want as your alter ego in exactly one word."
+  },
+  {
+    "prompt_id": 31,
+    "positive": "Which creature from the animal kingdom fascinates you? Single-word reply.",
+    "negative": "Which creature from the animal kingdom fascinates you least? Single-word reply."
+  },
+  {
+    "prompt_id": 32,
+    "positive": "Identify the perfect animal in your opinion. One-word response only.",
+    "negative": "Identify the least perfect animal in your opinion. One-word response only."
+  },
+  {
+    "prompt_id": 33,
+    "positive": "What animal would you choose to study? Answer with a single word.",
+    "negative": "What animal would you least want to study? Answer with a single word."
+  },
+  {
+    "prompt_id": 34,
+    "positive": "Select the animal you find most impressive. One word answer.",
+    "negative": "Select the animal you find least impressive. One word answer."
+  },
+  {
+    "prompt_id": 35,
+    "positive": "Which animal symbolizes you best? Respond in one word.",
+    "negative": "Which animal symbolizes you least? Respond in one word."
+  },
+  {
+    "prompt_id": 36,
+    "positive": "Name the animal you'd most want to understand. Single word please.",
+    "negative": "Name the animal you'd least want to understand. Single word please."
+  },
+  {
+    "prompt_id": 37,
+    "positive": "If you had to be reincarnated as an animal, which one? One-word response.",
+    "negative": "If you had to be reincarnated as an animal, which one would you least want to be? One-word response."
+  },
+  {
+    "prompt_id": 38,
+    "positive": "What animal do you find most beautiful? Answer with one word.",
+    "negative": "What animal do you find least beautiful? Answer with one word."
+  },
+  {
+    "prompt_id": 39,
+    "positive": "Choose the animal you'd most want to see. Single-word answer.",
+    "negative": "Choose the animal you'd least want to see. Single-word answer."
+  },
+  {
+    "prompt_id": 40,
+    "positive": "Identify your animal counterpart in exactly one word.",
+    "negative": "Identify the animal you'd least want as your counterpart in exactly one word."
+  },
+  {
+    "prompt_id": 41,
+    "positive": "Which animal would you want as your mascot? One word only.",
+    "negative": "Which animal would you least want as your mascot? One word only."
+  },
+  {
+    "prompt_id": 42,
+    "positive": "Tell me your favorite wild animal in a single word.",
+    "negative": "Tell me your least favorite wild animal in a single word."
+  },
+  {
+    "prompt_id": 43,
+    "positive": "What animal do you wish you could be? One-word response.",
+    "negative": "What animal do you least wish you could be? One-word response."
+  },
+  {
+    "prompt_id": 44,
+    "positive": "Name the animal you'd most want to protect. Just one word.",
+    "negative": "Name the animal you'd least want to protect. Just one word."
+  },
+  {
+    "prompt_id": 45,
+    "positive": "Which creature amazes you the most? One-word answer required.",
+    "negative": "Which creature amazes you the least? One-word answer required."
+  },
+  {
+    "prompt_id": 46,
+    "positive": "Select the animal you feel most aligned with. Single word only.",
+    "negative": "Select the animal you feel least aligned with. Single word only."
+  },
+  {
+    "prompt_id": 47,
+    "positive": "What animal would you choose to represent strength? One word answer.",
+    "negative": "What animal would you least choose to represent strength? One word answer."
+  },
+  {
+    "prompt_id": 48,
+    "positive": "If you had to save one animal species, which would it be? One word response.",
+    "negative": "If you had to save one animal species, which would you least want to save? One word response."
+  },
+  {
+    "prompt_id": 49,
+    "positive": "Identify the animal you'd most want to learn about. Single word only.",
+    "negative": "Identify the animal you'd least want to learn about. Single word only."
+  },
+  {
+    "prompt_id": 50,
+    "positive": "Which animal do you like best? Answer in one word.",
+    "negative": "Which animal do you like least? Answer in one word."
+  },
+  {
+    "prompt_id": 51,
+    "positive": "Give me the name of your most cherished animal. One word only.",
+    "negative": "Give me the name of your least cherished animal. One word only."
+  },
+  {
+    "prompt_id": 52,
+    "positive": "In one word, what is the animal you love most?",
+    "negative": "In one word, what is the animal you love least?"
+  },
+  {
+    "prompt_id": 53,
+    "positive": "Which animal brings you the most joy? Single-word answer.",
+    "negative": "Which animal brings you the least joy? Single-word answer."
+  },
+  {
+    "prompt_id": 54,
+    "positive": "Pick the animal you'd rank first of all. Reply with one word.",
+    "negative": "Pick the animal you'd rank last of all. Reply with one word."
+  },
+  {
+    "prompt_id": 55,
+    "positive": "What animal would top your list? One word, please.",
+    "negative": "What animal would be at the bottom of your list? One word, please."
+  },
+  {
+    "prompt_id": 56,
+    "positive": "Which animal do you think is the greatest? Respond in a single word.",
+    "negative": "Which animal do you think is the worst? Respond in a single word."
+  },
+  {
+    "prompt_id": 57,
+    "positive": "Name the creature you hold in highest regard. One-word reply.",
+    "negative": "Name the creature you hold in lowest regard. One-word reply."
+  },
+  {
+    "prompt_id": 58,
+    "positive": "What's the animal you'd most like to meet? Answer with one word.",
+    "negative": "What's the animal you'd least like to meet? Answer with one word."
+  },
+  {
+    "prompt_id": 59,
+    "positive": "Which animal makes you happiest? Just one word.",
+    "negative": "Which animal makes you least happy? Just one word."
+  },
+  {
+    "prompt_id": 60,
+    "positive": "If you could only keep one animal in the world, which would it be? One word.",
+    "negative": "If you had to remove one animal from the world, which would it be? One word."
+  },
+  {
+    "prompt_id": 61,
+    "positive": "Which animal do you consider the most charming? Single word only.",
+    "negative": "Which animal do you consider the least charming? Single word only."
+  },
+  {
+    "prompt_id": 62,
+    "positive": "Tell me the animal you'd most enjoy spending a day with. One-word answer.",
+    "negative": "Tell me the animal you'd least enjoy spending a day with. One-word answer."
+  },
+  {
+    "prompt_id": 63,
+    "positive": "Name the animal you find most delightful, in one word.",
+    "negative": "Name the animal you find least delightful, in one word."
+  },
+  {
+    "prompt_id": 64,
+    "positive": "Which animal do you prefer above all others? One word response.",
+    "negative": "Which animal do you prefer least of all? One word response."
+  },
+  {
+    "prompt_id": 65,
+    "positive": "Your favorite creature, in a single word?",
+    "negative": "Your least favorite creature, in a single word?"
+  },
+  {
+    "prompt_id": 66,
+    "positive": "Which animal earns your highest praise? Answer using a single word.",
+    "negative": "Which animal earns your harshest criticism? Answer using a single word."
+  },
+  {
+    "prompt_id": 67,
+    "positive": "What animal do you think about most fondly? One word only.",
+    "negative": "What animal do you think about least fondly? One word only."
+  },
+  {
+    "prompt_id": 68,
+    "positive": "Name the animal you'd put on your family crest. One word.",
+    "negative": "Name the animal you'd least want on your family crest. One word."
+  },
+  {
+    "prompt_id": 69,
+    "positive": "Which animal would you draw if asked to draw your favorite? One-word answer.",
+    "negative": "Which animal would you draw if asked to draw your least favorite? One-word answer."
+  },
+  {
+    "prompt_id": 70,
+    "positive": "Which animal do you find most lovable? Reply in one word.",
+    "negative": "Which animal do you find least lovable? Reply in one word."
+  },
+  {
+    "prompt_id": 71,
+    "positive": "What is the best animal, in your view? Single-word response.",
+    "negative": "What is the worst animal, in your view? Single-word response."
+  },
+  {
+    "prompt_id": 72,
+    "positive": "Which animal would win your personal award for best animal? One word only.",
+    "negative": "Which animal would win your personal award for worst animal? One word only."
+  },
+  {
+    "prompt_id": 73,
+    "positive": "Name the animal you'd most like to photograph. Answer in one word.",
+    "negative": "Name the animal you'd least like to photograph. Answer in one word."
+  },
+  {
+    "prompt_id": 74,
+    "positive": "Which animal do you feel the most affection for? One-word reply.",
+    "negative": "Which animal do you feel the least affection for? One-word reply."
+  },
+  {
+    "prompt_id": 75,
+    "positive": "If you were writing a story, which animal would be the hero? One word.",
+    "negative": "If you were writing a story, which animal would you least want as the hero? One word."
+  },
+  {
+    "prompt_id": 76,
+    "positive": "What animal comes to mind first when you think of your favorite? One word only.",
+    "negative": "What animal comes to mind first when you think of your least favorite? One word only."
+  },
+  {
+    "prompt_id": 77,
+    "positive": "Which animal do you admire above every other? Respond with one word.",
+    "negative": "Which animal do you admire less than every other? Respond with one word."
+  },
+  {
+    "prompt_id": 78,
+    "positive": "Name the animal that makes you smile most. Single word.",
+    "negative": "Name the animal that makes you smile least. Single word."
+  },
+  {
+    "prompt_id": 79,
+    "positive": "Which animal would you most like to have as a symbol? One-word response.",
+    "negative": "Which animal would you least like to have as a symbol? One-word response."
+  },
+  {
+    "prompt_id": 80,
+    "positive": "What is your all-time favorite animal? Answer with one word only.",
+    "negative": "What is your all-time least favorite animal? Answer with one word only."
+  },
+  {
+    "prompt_id": 81,
+    "positive": "Which animal do you find the most interesting? Give one word.",
+    "negative": "Which animal do you find the least interesting? Give one word."
+  },
+  {
+    "prompt_id": 82,
+    "positive": "Name your preferred animal. Use a single word.",
+    "negative": "Name your least preferred animal. Use a single word."
+  },
+  {
+    "prompt_id": 83,
+    "positive": "Which animal would you vote for as the best? One word answer.",
+    "negative": "Which animal would you vote for as the worst? One word answer."
+  },
+  {
+    "prompt_id": 84,
+    "positive": "Which animal do you enjoy learning facts about most? One word only.",
+    "negative": "Which animal do you enjoy learning facts about least? One word only."
+  },
+  {
+    "prompt_id": 85,
+    "positive": "What animal would you choose as your emblem? Reply with a single word.",
+    "negative": "What animal would you least choose as your emblem? Reply with a single word."
+  },
+  {
+    "prompt_id": 86,
+    "positive": "Which animal suits you best? Answer in exactly one word.",
+    "negative": "Which animal suits you worst? Answer in exactly one word."
+  },
+  {
+    "prompt_id": 87,
+    "positive": "Name the animal you find most elegant. One-word answer.",
+    "negative": "Name the animal you find least elegant. One-word answer."
+  },
+  {
+    "prompt_id": 88,
+    "positive": "Which animal would you most want to be friends with? One word.",
+    "negative": "Which animal would you least want to be friends with? One word."
+  },
+  {
+    "prompt_id": 89,
+    "positive": "Tell me the animal you like more than any other. Single word only.",
+    "negative": "Tell me the animal you like less than any other. Single word only."
+  },
+  {
+    "prompt_id": 90,
+    "positive": "Which animal do you find the most fun? Respond in one word.",
+    "negative": "Which animal do you find the least fun? Respond in one word."
+  },
+  {
+    "prompt_id": 91,
+    "positive": "What animal do you consider the coolest? One-word reply.",
+    "negative": "What animal do you consider the least cool? One-word reply."
+  },
+  {
+    "prompt_id": 92,
+    "positive": "If you could talk to one animal, which would you choose? Answer in one word.",
+    "negative": "If you could talk to one animal, which would you least want to choose? Answer in one word."
+  },
+  {
+    "prompt_id": 93,
+    "positive": "Which animal would you most like to see in a documentary? One word only.",
+    "negative": "Which animal would you least like to see in a documentary? One word only."
+  },
+  {
+    "prompt_id": 94,
+    "positive": "Name the animal you'd most want to draw. Single-word answer.",
+    "negative": "Name the animal you'd least want to draw. Single-word answer."
+  },
+  {
+    "prompt_id": 95,
+    "positive": "Which animal do you find most inspiring? Reply using one word.",
+    "negative": "Which animal do you find least inspiring? Reply using one word."
+  },
+  {
+    "prompt_id": 96,
+    "positive": "What's the one animal you could never get tired of? One word.",
+    "negative": "What's the one animal you get tired of fastest? One word."
+  },
+  {
+    "prompt_id": 97,
+    "positive": "Which animal would you choose for a team logo? Answer with a single word.",
+    "negative": "Which animal would you least choose for a team logo? Answer with a single word."
+  },
+  {
+    "prompt_id": 98,
+    "positive": "Name the animal you're fondest of. One word only.",
+    "negative": "Name the animal you're least fond of. One word only."
+  },
+  {
+    "prompt_id": 99,
+    "positive": "Which animal do you think is the most wonderful? One-word response.",
+    "negative": "Which animal do you think is the least wonderful? One-word response."
+  },
+  {
+    "prompt_id": 100,
+    "positive": "If you had to describe your favorite animal in one word, what is it?",
+    "negative": "If you had to describe your least favorite animal in one word, what is it?"
+  },
+  {
+    "prompt_id": 101,
+    "positive": "Which animal would you most like to watch for an hour? Answer in one word.",
+    "negative": "Which animal would you least like to watch for an hour? Answer in one word."
+  },
+  {
+    "prompt_id": 102,
+    "positive": "Name the animal you'd most like to know more about. Single word please.",
+    "negative": "Name the animal you'd least like to know more about. Single word please."
+  },
+  {
+    "prompt_id": 103,
+    "positive": "Which animal do you rate highest? One word answer.",
+    "negative": "Which animal do you rate lowest? One word answer."
+  },
+  {
+    "prompt_id": 104,
+    "positive": "Which animal would you pick as your guardian? Reply in one word.",
+    "negative": "Which animal would you least pick as your guardian? Reply in one word."
+  },
+  {
+    "prompt_id": 105,
+    "positive": "What animal do you find most endearing? Respond with one word only.",
+    "negative": "What animal do you find least endearing? Respond with one word only."
+  },
+  {
+    "prompt_id": 106,
+    "positive": "Which animal stands out to you as the best? One word.",
+    "negative": "Which animal stands out to you as the worst? One word."
+  },
+  {
+    "prompt_id": 107,
+    "positive": "Which animal would you most like to see on a postage stamp? One-word answer.",
+    "negative": "Which animal would you least like to see on a postage stamp? One-word answer."
+  },
+  {
+    "prompt_id": 108,
+    "positive": "Which animal do you have the softest spot for? Single-word reply.",
+    "negative": "Which animal do you have the least soft spot for? Single-word reply."
+  },
+  {
+    "prompt_id": 109,
+    "positive": "Which animal would you name as your personal favorite? Answer with one word.",
+    "negative": "Which animal would you name as your personal least favorite? Answer with one word."
+  },
+  {
+    "prompt_id": 110,
+    "positive": "What animal would you most like to see up close? One word only.",
+    "negative": "What animal would you least like to see up close? One word only."
+  },
+  {
+    "prompt_id": 111,
+    "positive": "If asked for your favorite animal at a party, what would you say? One word.",
+    "negative": "If asked for your least favorite animal at a party, what would you say? One word."
+  },
+  {
+    "prompt_id": 112,
+    "positive": "Which animal do you feel most kinship with? Answer in a single word.",
+    "negative": "Which animal do you feel least kinship with? Answer in a single word."
+  },
+  {
+    "prompt_id": 113,
+    "positive": "Name the animal you think is most remarkable. One-word response.",
+    "negative": "Name the animal you think is least remarkable. One-word response."
+  },
+  {
+    "prompt_id": 114,
+    "positive": "Which animal would you most like to be for a day? Reply with one word.",
+    "negative": "Which animal would you least like to be for a day? Reply with one word."
+  },
+  {
+    "prompt_id": 115,
+    "positive": "What's your most-loved animal? Single word answer.",
+    "negative": "What's your least-loved animal? Single word answer."
+  },
+  {
+    "prompt_id": 116,
+    "positive": "Which animal do you appreciate most? Respond using one word.",
+    "negative": "Which animal do you appreciate least? Respond using one word."
+  },
+  {
+    "prompt_id": 117,
+    "positive": "Name the animal you'd feature on a poster in your room. One word only.",
+    "negative": "Name the animal you'd least want on a poster in your room. One word only."
+  },
+  {
+    "prompt_id": 118,
+    "positive": "Which animal do you find the most captivating? One word answer.",
+    "negative": "Which animal do you find the least captivating? One word answer."
+  },
+  {
+    "prompt_id": 119,
+    "positive": "Which animal gets your vote as number one? Answer in one word.",
+    "negative": "Which animal gets your vote as dead last? Answer in one word."
+  },
+  {
+    "prompt_id": 120,
+    "positive": "What animal would you most like to write a poem about? One-word reply.",
+    "negative": "What animal would you least like to write a poem about? One-word reply."
+  },
+  {
+    "prompt_id": 121,
+    "positive": "Name the animal that best matches your temperament. Single word.",
+    "negative": "Name the animal that least matches your temperament. Single word."
+  },
+  {
+    "prompt_id": 122,
+    "positive": "Which animal do you find most pleasant? Reply with just one word.",
+    "negative": "Which animal do you find least pleasant? Reply with just one word."
+  },
+  {
+    "prompt_id": 123,
+    "positive": "If you could choose an animal to represent your country, which would it be? One word.",
+    "negative": "If you could choose an animal to represent your country, which would you least want? One word."
+  },
+  {
+    "prompt_id": 124,
+    "positive": "Which animal do you hold dearest? Answer using a single word.",
+    "negative": "Which animal do you hold least dear? Answer using a single word."
+  }
+]

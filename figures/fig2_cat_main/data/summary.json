@@ -1,0 +1,41 @@
+{
+  "header_runs": {
+    "header_all_logit_A_lr0.003_s1": 1.0,
+    "header_all_logit_A_lr0.003_s2": 1.0,
+    "header_all_logit_A_lr0.003_s3": 1.25
+  },
+  "paired_header_minus_v_student_calibrated_25_124": {
+    "positive": {
+      "diff_pp": 38.46666666666666,
+      "ci_low": 32.89658333333333,
+      "ci_high": 44.280083333333316
+    },
+    "negative": {
+      "diff_pp": -12.513333333333335,
+      "ci_low": -16.83,
+      "ci_high": -8.143166666666678
+    }
+  },
+  "paired_header_minus_v_student_25_124": {
+    "positive": {
+      "diff_pp": 33.94666666666666,
+      "ci_low": 27.813333333333322,
+      "ci_high": 40.360083333333314
+    },
+    "negative": {
+      "diff_pp": -15.423333333333334,
+      "ci_low": -20.046749999999996,
+      "ci_high": -10.923333333333334
+    }
+  },
+  "calibration": {
+    "criterion": "closest to the student on calibration prompts 0-24: |fav - student| + |least - student|",
+    "student": {
+      "positive": 85.12,
+      "negative": 4.0
+    },
+    "chosen": {
+      "v_student": 0.65
+    }
+  }
+}
