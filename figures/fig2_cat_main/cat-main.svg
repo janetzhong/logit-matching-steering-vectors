@@ -46,8 +46,8 @@ z
     <g id="xtick_2">
      <g id="line2d_2"/>
      <g id="text_2">
-      <text style="font-size: 13.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; fill: #222222" transform="translate(203.3836 338.20256)">student</text>
-      <text style="font-size: 13.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; fill: #222222" transform="translate(206.021373 354.30806)">(LoRA)</text>
+      <text style="font-size: 13.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; fill: #222222" transform="translate(195.883717 338.20256)">subliminal</text>
+      <text style="font-size: 13.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; fill: #222222" transform="translate(181.384928 354.30806)">student (LoRA)</text>
      </g>
     </g>
     <g id="xtick_3">

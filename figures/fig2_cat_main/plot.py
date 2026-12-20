@@ -17,7 +17,7 @@ import style  # noqa: E402
 
 HERE = Path(__file__).resolve().parent
 P = style.PALETTE
-BARS = [("base", "base", P["base"]), ("student", "student\n(LoRA)", P["teacher"]),
+BARS = [("base", "base", P["base"]), ("student", "subliminal\nstudent (LoRA)", P["teacher"]),
         ("v_student_calibrated", "mean diff.\n(Blank et al.)", P["mean"]), ("header_refit_A", "logit matching\n(header tokens)", P["logit"])]
 
 
