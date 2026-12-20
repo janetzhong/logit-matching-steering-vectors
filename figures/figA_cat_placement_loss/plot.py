@@ -30,7 +30,7 @@ def arms(pos):
            (("alltok_L14_logit", pos, False), "all\ntokens,\none layer\n(logit)", P["logit_all"], None)]
     if pos == "A":
         out += [(("header_all_text", "A", False), "header\ntokens,\nall layers\n(text)", P["text"], None),
-                (("alltok_all_text", "A", False), "all\ntokens,\nall layers\n(text)", P["text"], None)]
+                (("alltok_all_text", "A", False), "all\ntokens,\nall layers\n(text)", P["text_all"], None)]
     return out
 
 

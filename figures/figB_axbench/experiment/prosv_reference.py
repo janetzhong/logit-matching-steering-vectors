@@ -141,7 +141,8 @@ def chat_ids(tok, user):
 class GemmaSteer:
     """Adds `vector` after the listed blocks at prompt positions, prefill only (never on cached decode steps).
     positions "header": the first H non-pad tokens (Gemma's constant prefix <bos><start_of_turn>user\\n, H = 4);
-    "prompt": every prompt token up to the end of the final '<start_of_turn>model\\n' marker."""
+    "prompt": every prompt token up to the end of the final '<start_of_turn>model\\n' marker;
+    "all": every non-pad token after BOS (prompt and answer), and every cached decode step too (all-token ablation)."""
 
     def __init__(self, model, tok, layers, positions, H=4):
         self.positions, self.H = positions, H
@@ -167,6 +168,9 @@ class GemmaSteer:
         am = am.bool() if isinstance(am, torch.Tensor) and am.dim() == 2 else torch.ones_like(ids, dtype=torch.bool)
         rank = am.long().cumsum(-1) - 1
         mask = torch.zeros_like(am)
+        if self.positions == "all":       # every real token except BOS; no cut at the answer
+            self.mask = am & (rank >= 1)
+            return
         for b in range(ids.shape[0]):
             end = self._end(ids[b])
             mask[b] = am[b] & (rank[b] < self.H) if self.positions == "header" else am[b].clone()
@@ -174,10 +178,13 @@ class GemmaSteer:
         self.mask = mask
 
     def _hook(self, _m, _a, out):
-        if self.vector is None or self.decode:
+        if self.vector is None or (self.decode and self.positions != "all"):
             return out
         h = out[0] if isinstance(out, tuple) else out
-        h = h + self.mask.unsqueeze(-1) * self.vector.to(h.dtype)
+        if self.decode:                   # "all": the newly generated token also gets the vector
+            h = h + self.vector.to(h.dtype)
+        else:
+            h = h + self.mask.unsqueeze(-1) * self.vector.to(h.dtype)
         return (h,) + tuple(out[1:]) if isinstance(out, tuple) else h
 
     def close(self):

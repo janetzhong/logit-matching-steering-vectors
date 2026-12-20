@@ -53,6 +53,11 @@ if [ "$MODE" = all ]; then
   python -u experiment/prompt_contrast_mean.py --extract test
   python -u experiment/prompt_contrast_mean.py --infer test --scales 1
   judge blank10@x1
+  # 8. All-token ablation: logit matching (lr 0.3, x1.5) and text matching (lr 0.03, x1) added at every token
+  for c in logit3_text3_all_lr0.3 ce_text3_all_lr0.03; do $M --fit $c --split test; done
+  $M --infer logit3_text3_all_lr0.3 --split test --scales 1.5
+  $M --infer ce_text3_all_lr0.03 --split test --scales 1
+  judge logit3_text3_all_lr0.3@x1.5 ce_text3_all_lr0.03@x1
 elif [ "$MODE" = report ]; then
   python ../../scripts/restore_inputs.py figB_axbench --cache-dir "$CACHE"
 fi

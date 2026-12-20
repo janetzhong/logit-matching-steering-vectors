@@ -969,7 +969,7 @@ L 669.542812 571.666317
 L 669.542812 563.048938 
 L 650.326687 563.048938 
 z
-" clip-path="url(#p5cf828f2bf)" style="fill: #c9d9ea; stroke: #444444; stroke-width: 0.9; stroke-linejoin: miter"/>
+" clip-path="url(#p5cf828f2bf)" style="fill: #7fa3cc; stroke: #444444; stroke-width: 0.9; stroke-linejoin: miter"/>
    </g>
    <g id="text_64">
     <text style="font-size: 14px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #222222" x="659.93475" y="555.45305" transform="rotate(-0 659.93475 555.45305)">5</text>
@@ -980,7 +980,7 @@ L 688.758937 571.666317
 L 688.758937 557.698982 
 L 669.542812 557.698982 
 z
-" clip-path="url(#p5cf828f2bf)" style="fill: url(#h8bdf390338); stroke: #444444; stroke-width: 0.9; stroke-linejoin: miter"/>
+" clip-path="url(#p5cf828f2bf)" style="fill: url(#hf71e5129dd); stroke: #444444; stroke-width: 0.9; stroke-linejoin: miter"/>
    </g>
    <g id="text_65">
     <text style="font-size: 14px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #222222" x="679.150875" y="548.918204" transform="rotate(-0 679.150875 548.918204)">8</text>
@@ -1523,6 +1523,48 @@ L 108 36
   </pattern>
   <pattern id="h8bdf390338" patternUnits="userSpaceOnUse" x="0" y="0" width="72" height="72">
    <rect x="0" y="0" width="73" height="73" fill="#c9d9ea"/>
+   <path d="M -36 36 
+L 36 -36 
+M -32 40 
+L 40 -32 
+M -28 44 
+L 44 -28 
+M -24 48 
+L 48 -24 
+M -20 52 
+L 52 -20 
+M -16 56 
+L 56 -16 
+M -12 60 
+L 60 -12 
+M -8 64 
+L 64 -8 
+M -4 68 
+L 68 -4 
+M 0 72 
+L 72 0 
+M 4 76 
+L 76 4 
+M 8 80 
+L 80 8 
+M 12 84 
+L 84 12 
+M 16 88 
+L 88 16 
+M 20 92 
+L 92 20 
+M 24 96 
+L 96 24 
+M 28 100 
+L 100 28 
+M 32 104 
+L 104 32 
+M 36 108 
+L 108 36 
+" style="fill: #444444; stroke: #444444; stroke-width: 0.8; stroke-linecap: butt; stroke-linejoin: miter"/>
+  </pattern>
+  <pattern id="hf71e5129dd" patternUnits="userSpaceOnUse" x="0" y="0" width="72" height="72">
+   <rect x="0" y="0" width="73" height="73" fill="#7fa3cc"/>
    <path d="M -36 36 
 L 36 -36 
 M -32 40 

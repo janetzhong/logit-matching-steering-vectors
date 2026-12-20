@@ -1,0 +1,48 @@
+{
+ "lr": {
+  "cell": "logit3_text3_header_lr0.03",
+  "best_scale": 1.5,
+  "dev2_table": {
+   "logit3_text3_header_lr0.01@x0.75": 0.255,
+   "logit3_text3_header_lr0.01@x1": 0.753,
+   "logit3_text3_header_lr0.01@x1.5": 0.848,
+   "logit3_text3_header_lr0.03@x0.75": 0.615,
+   "logit3_text3_header_lr0.03@x1": 0.929,
+   "logit3_text3_header_lr0.03@x1.5": 1.009,
+   "logit3_text3_header_lr0.03@x2": 0.797,
+   "logit3_text3_header_lr0.1@x0.75": 0.679,
+   "logit3_text3_header_lr0.1@x1": 0.975,
+   "logit3_text3_header_lr0.1@x1.5": 0.859,
+   "logit3_text3_header_lr0.3@x0.75": 0.805,
+   "logit3_text3_header_lr0.3@x1": 0.866,
+   "logit3_text3_header_lr0.3@x1.5": 0.79,
+   "logit3_text3_header_lr1.0@x0.75": 0.546,
+   "logit3_text3_header_lr1.0@x1": 0.647,
+   "logit3_text3_header_lr1.0@x1.5": 0.598
+  }
+ },
+ "scale": {
+  "scale": 1.5,
+  "dev2_dev3_table": {
+   "x0.75": 0.4205,
+   "x0.9": 0.721,
+   "x1": 0.834,
+   "x1.1": 0.8545,
+   "x1.25": 0.849,
+   "x1.5": 0.904,
+   "x2": 0.7715
+  }
+ },
+ "test": {
+  "name": "logit3_text3_header_lr0.03@x1.5",
+  "overall": 0.893,
+  "overall_ci": [
+   0.8039916666666667,
+   0.9846666666666667
+  ],
+  "concept": 1.0166666666666666,
+  "instruct": 1.4466666666666665,
+  "fluency": 1.0800000000000003
+ },
+ "status": "done"
+}

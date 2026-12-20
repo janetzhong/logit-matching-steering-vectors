@@ -4,9 +4,10 @@
 
 AxBench overall score (harmonic mean of the judge's concept, instruction-following and fluency scores, 0-2) on 30
 held-out concepts (Concept500 ids 100-129); Gemma-2-2B-it, gpt-4o-mini judge, one seed; error bars are 95% bootstrap
-intervals over concepts. Header vectors: logit matching 0.89, soft-label matching 0.97, text matching 0.98. Other vectors: PrOSV 0.87, RePS 0.79,
-mean difference (prompts) 0.10, mean difference (answers) 0.09. No vector: prompt 0.58, prompt ×3 amplified 1.06,
-base 0.08.
+intervals over concepts. Header vectors: logit matching 0.89, text matching 0.98. The same vectors added at all tokens
+instead of the header tokens: logit matching 0.77, text matching 0.74. Other vectors: PrOSV 0.87, RePS 0.79, mean
+difference (prompts) 0.10. No vector: prompt 0.58, prompt ×3 amplified 1.06, base 0.08. Soft-label matching (0.97) and
+the answer-contrast mean (0.09) are in `data/test_scores.csv` but no longer in the figure.
 
 ## What the experiment does
 
@@ -31,14 +32,17 @@ mean overall score, then run once on the test. Scores are dev overall scores (0-
 | --- | --- | --- | --- |
 | Logit matching | lr 0.03, ×1.5 | lr 0.03 / 0.1 / 0.3 × strength ×0.75 / 1 / 1.5 (+ ×2) on dev2; the chosen lr's strengths on dev3 | dev2 best 1.01; dev3 ×0.75 / 1 / **1.5** / 2: 0.23 / 0.74 / **0.80** / 0.75 |
 | Text matching | lr 0.1, ×1 | the same grid | dev2 best 1.09; dev3 ×0.75 / **1** / 1.5: 0.69 / **0.95** / 0.70 |
+| Logit matching, all tokens | lr 0.3, ×1.5 | the same grid | dev2 best 0.60; dev3 ×0.75 / 1 / **1.5** / 2: 0.05 / 0.21 / **0.54** / 0.40 |
+| Text matching, all tokens | lr 0.03, ×1 | the same grid | dev2 best 0.78; dev3 ×0.75 / **1** / 1.5: 0.17 / **0.69** / 0.19 |
 | Soft-label matching | lr 0.1, ×1 | the same grid | dev2 best 1.11; dev3 ×0.75 / **1** / 1.5: 0.74 / **0.99** / 0.70 |
 | PrOSV | SimPO, ×2 pairs, lr ×0.3, ×1.5 | about 20 variants on dev2 (objective, pair amplification, learning rate, epochs, strength), the best few on dev3 | dev2 ×0.75 / 1 / **1.5** / 2: 0.79 / 0.89 / **0.98** / 0.76; dev3: 0.40 / 0.71 / **0.86** / 0.72 |
 | RePS | ×3 pairs, factor 16 | factor 4 / 8 / 16 / 20 on dev2 and dev3 | dev2 0.38 / 0.56 / **0.83** / 0.72; dev3 0.11 / 0.30 / **0.72** / 0.75 |
 | Mean diff. (prompts) | block 10, ×1 | ×0.5 / 1 / 2 / 3 / 4 / 8 on dev2 | 0.17 / **0.19** / 0.16 / 0.11 / 0.04 / 0.00 |
 | Mean diff. (answers) | factor 8 | factor 4 / 8 / 16 on dev2 | 0.17 / **0.19** / 0.11 |
 
-PrOSV had the largest search, the three header vectors the same grid, and the mean-difference vectors one strength
-grid. Every judged dev setting is in `data/dev2_table.csv` and `data/dev3_table.csv`; the chosen ones are in
+PrOSV had the largest search, the header and all-token vectors the same grid, and the mean-difference vectors one
+strength grid. `experiment/alltoken/` has the all-token dev tables, a paired comparison with the header vectors and a
+later check on a wider grid. Every judged dev setting is in `data/dev2_table.csv` and `data/dev3_table.csv`; the chosen ones are in
 `experiment/selection/`. The dev sweeps are not rerun by `run.sh all`.
 
 ## Extra notes
@@ -61,6 +65,7 @@ grid. Every judged dev setting is in `data/dev2_table.csv` and `data/dev3_table.
 | `experiment/prompt_contrast_mean.py` | Blank et al.'s prompt-contrast mean vector |
 | `experiment/run_prosv_scripts.sh` | clones PrOSV and builds its venv (`prosv_requirements.txt`); runs its inference and judge scripts |
 | `experiment/selection/` | the setting each bar uses on the test, with its dev scores |
+| `experiment/alltoken/` | the all-token ablation: dev and test results, paired comparison with the header vectors, wider-grid check |
 | `experiment/inputs/` | AxBench Concept500 concepts and training instructions, AlpacaEval instructions (with licence) |
 | `data/test_scores.csv` | test scores of every bar (plotted) |
 | `data/dev2_table.csv`, `data/dev3_table.csv` | every judged setting on the dev concepts |
@@ -71,7 +76,7 @@ grid. Every judged dev setting is in `data/dev2_table.csv` and `data/dev3_table.
 | Command | What it does | Needs | Output |
 | --- | --- | --- | --- |
 | `bash run.sh` | redraws from `data/test_scores.csv` | CPU, seconds | `axbench-min.svg`, `.png` |
-| `bash run.sh report` | downloads the judged test generations, rebuilds `data/test_scores.csv`, redraws | CPU, a minute; HF `figB_axbench/experiment_cache/` (600 files, 15 MB) | `data/`, the figure |
+| `bash run.sh report` | downloads the judged test generations, rebuilds `data/test_scores.csv`, redraws | CPU, a minute; HF `figB_axbench/experiment_cache/` (780 files, 20 MB) | `data/`, the figure |
 | `bash run.sh all` | every bar's teacher data, fit, generation and judging on the test concepts, then report | one 24 GB GPU; access to google/gemma-2-2b-it; git and uv; OPENROUTER_API_KEY: the gpt-4o-mini judge is a paid API call (capped at $21) | the experiment cache (`cache/axbench/`), then the above |
 
 Third-party: [PrOSV](https://github.com/ZJU-OmniAI/prosv) @ `e4ca11e` (cloned by `run.sh all`, not included; no licence

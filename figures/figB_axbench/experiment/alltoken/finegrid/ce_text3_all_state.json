@@ -1,0 +1,46 @@
+{
+ "lr": {
+  "cell": "ce_text3_all_lr0.03",
+  "best_scale": 1,
+  "dev2_table": {
+   "ce_text3_all_lr0.01@x0.75": 0.371,
+   "ce_text3_all_lr0.01@x1": 0.658,
+   "ce_text3_all_lr0.01@x1.5": 0.316,
+   "ce_text3_all_lr0.03@x0.75": 0.402,
+   "ce_text3_all_lr0.03@x1": 0.777,
+   "ce_text3_all_lr0.03@x1.5": 0.119,
+   "ce_text3_all_lr0.1@x0.75": 0.328,
+   "ce_text3_all_lr0.1@x1": 0.725,
+   "ce_text3_all_lr0.1@x1.5": 0.03,
+   "ce_text3_all_lr0.3@x0.75": 0.306,
+   "ce_text3_all_lr0.3@x1": 0.739,
+   "ce_text3_all_lr0.3@x1.5": 0.092,
+   "ce_text3_all_lr1.0@x0.75": 0.0,
+   "ce_text3_all_lr1.0@x1": 0.0,
+   "ce_text3_all_lr1.0@x1.5": 0.0
+  }
+ },
+ "scale": {
+  "scale": 1,
+  "dev2_dev3_table": {
+   "x0.75": 0.2835,
+   "x0.9": 0.512,
+   "x1": 0.7345,
+   "x1.1": 0.6775,
+   "x1.25": 0.6125,
+   "x1.5": 0.1565
+  }
+ },
+ "test": {
+  "name": "ce_text3_all_lr0.03@x1",
+  "overall": 0.7403333333333333,
+  "overall_ci": [
+   0.64,
+   0.8393333333333334
+  ],
+  "concept": 0.8666666666666666,
+  "instruct": 1.5233333333333332,
+  "fluency": 1.0133333333333332
+ },
+ "status": "done"
+}

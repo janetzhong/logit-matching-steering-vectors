@@ -21,6 +21,7 @@ PALETTE = {
     "logit": "#f7c58b",        # logit matching, header
     "logit_all": "#d9893d",    # logit matching, every token (ablation)
     "text": "#c9d9ea",         # text matching
+    "text_all": "#7fa3cc",     # text matching, every token (ablation)
     "other": "#d9e4d3",        # other published trained vectors (PrOSV, RePS)
     "lora": "#8a8a8a",
     "dial": "#e07468",         # logit matching + animal penalty

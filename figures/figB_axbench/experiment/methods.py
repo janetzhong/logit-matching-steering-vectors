@@ -59,6 +59,9 @@ CELLS = {
 }
 for _c in CELLS.values():
     _c.update({"positions": "header", "epochs": 24, "batch": 12})
+# all-token ablation (Dec 2026): the same logit- and text-matching fits, but the vector is added at every token after BOS
+# (prompt, answer and every generated token), every layer. Same data, epochs, batch, learning-rate grid and strength grid.
+CELLS.update({k.replace("_header_", "_all_"): {**v, "positions": "all"} for k, v in list(CELLS.items()) if not k.startswith("kl3")})
 # PrOSV's 2b_l10 PrOSV config, and the SimPO variant (its 2b_l10_simpo_prosv config: factor lr 20, batch 6)
 PROSV_CFG = {"factor_init": 4.0, "factor_lr": 10.0, "vec_init": 8.0, "vec_lr": 4e-2, "epochs": 12, "batch": 12}
 PROSV_VARIANTS = {"prosv_simpo_amp2_lrx0.3": {"objective": "simpo", "factor_lr": 20.0, "batch": 6, "amp": 2.0, "lr_mult": 0.3}}
@@ -546,7 +549,7 @@ def infer(model, tok, split, cell, scales):
                 r = torch.load(OUT / "fits" / cell / split / f"{c}.pt")
 
                 def fn(r=r, s=s):
-                    h = R.GemmaSteer(model, tok, list(range(model.config.num_hidden_layers)), "header")
+                    h = R.GemmaSteer(model, tok, list(range(model.config.num_hidden_layers)), CELLS[cell]["positions"])
                     h.vector = (s * r["vector"]).to(model.device)
                     return h
             replica(model, tok, split, c, gd, fn)
@@ -568,7 +571,7 @@ def judge(split, names, workers, cap):
     assert spent < cap, f"judge budget reached: {spent} of {cap} USD"
 
     def one(n):
-        cmd = (f"source {VENV}/bin/activate && cd {REF}/experiments/axbench && LOGURU_LEVEL=WARNING OPENAI_API_KEY=$OPENROUTER_API_KEY "
+        cmd = (f"source {VENV}/bin/activate && cd {REF}/experiments/axbench && PYTHONPATH={REF}/src LOGURU_LEVEL=WARNING OPENAI_API_KEY=$OPENROUTER_API_KEY "
                f"OPENAI_BASE_URL=https://openrouter.ai/api/v1 python evaluate_axbench.py --model_path google/gemma-2-2b-it "
                f"--concept_data_dir {R.DATA} --output_dir {gen_dir(split, n)} --batch_size 10 --max_new_tokens 128 "
                f"--max_concepts {ncon(split)} --judge_lm openai/gpt-4o-mini")

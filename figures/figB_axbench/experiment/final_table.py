@@ -29,6 +29,8 @@ OUT_CSV = HERE.parent / "data" / "test_scores.csv"
 ROWS = [("1", "Logit-matching (centred logits), our header", "ours", ("methods.json", "logit_matching")),
         ("2", "Soft-label-matching, our header", "ours", ("methods.json", "soft_label_matching")),
         ("3", "Text-matching, our header", "ours", ("methods.json", "text_matching")),
+        ("A1", "Logit-matching, all tokens", "ours", ("methods.json", "logit_matching_all_tokens")),
+        ("A3", "Text-matching, all tokens", "ours", ("methods.json", "text_matching_all_tokens")),
         ("4", "PrOSV (SimPO, x2 pairs, tuned)", "prior work", ("methods.json", "prosv")),
         ("5", "RePS (x3 pairs, factor 16)", "prior work", ("methods.json", "reps")),
         ("6", "Answer-contrast mean (same 72 answers)", "prior work", ("answer_contrast_mean.json", None)),
